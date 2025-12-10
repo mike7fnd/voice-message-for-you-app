@@ -1,0 +1,44 @@
+[
+  {
+    "id": "bb56c51e-db06-4902-a656-c2bfdebb8e45",
+    "recipientName": "Sample",
+    "note": "a short testt if this is working",
+    "audioUrl": "/recordings/bb56c51e-db06-4902-a656-c2bfdebb8e45.webm",
+    "createdAt": "2025-12-10T09:11:36.665Z"
+  },
+  {
+    "id": "7613a7d7-79e7-42a2-b865-5a716b962ebc",
+    "recipientName": "kris",
+    "note": "idk ",
+    "audioUrl": "/recordings/7613a7d7-79e7-42a2-b865-5a716b962ebc.webm",
+    "createdAt": "2025-12-10T09:24:05.239Z"
+  },
+  {
+    "id": "e5b0e8bd-fd73-489d-a661-63c0f78d7445",
+    "recipientName": "turon",
+    "note": "nagugutom na ako ay",
+    "audioUrl": "/recordings/e5b0e8bd-fd73-489d-a661-63c0f78d7445.webm",
+    "createdAt": "2025-12-10T09:26:11.145Z"
+  },
+  {
+    "id": "573532f6-3cc3-40be-98a6-d67694d1b39b",
+    "recipientName": "cornbeef",
+    "note": "i wanna fry u man",
+    "audioUrl": "/recordings/573532f6-3cc3-40be-98a6-d67694d1b39b.webm",
+    "createdAt": "2025-12-10T09:30:56.012Z"
+  },
+  {
+    "id": "b826907b-f58d-4517-a393-5fb02827ae03",
+    "recipientName": "kento",
+    "note": "good character",
+    "audioUrl": "/recordings/b826907b-f58d-4517-a393-5fb02827ae03.webm",
+    "createdAt": "2025-12-10T09:56:07.160Z"
+  },
+  {
+    "id": "136f9c95-31a1-4d29-b739-41f18933c5cc",
+    "recipientName": "arriana",
+    "note": "grande",
+    "audioUrl": "/recordings/136f9c95-31a1-4d29-b739-41f18933c5cc.webm",
+    "createdAt": "2025-12-10T09:59:01.132Z"
+  }
+]
